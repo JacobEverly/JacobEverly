@@ -1,6 +1,6 @@
 # Jacob Everly
 
-Technical product leader working on model customization, post-training, and inference.
+I build products where research meets production. That started with cryptography and security; now it's post-training, evaluation, and inference.
 
 I lead an open-model inference platform at [Boundless](https://boundless.network). Before that I took its distributed compute marketplace from concept to market (150+ providers, 10,000+ GPUs at peak, 1.9M jobs). Earlier: product at Ava Labs and systems engineering at Raytheon. I studied mechanical engineering as an undergraduate at Oklahoma State, then did my master's at Cornell Tech focused on machine learning.
 
